@@ -1,11 +1,13 @@
-def factorial(x):
-    """This is a reccursive function to find the factorial of an integer"""
-    if x==1 or x==0:
+def factorial(n):
+    if n==0:
         return 1
-    else:
-        return x*factorial(x-1)
-print(factorial.__doc__)
-print(f"Factorial of 1: {factorial(1)}")
-print(f"Factorial of 2: {factorial(2)}")
-print(f"Factorial of 5: {factorial(5)}")
-print(f"Factorial of 10: {factorial(10)}")
+    return n * factorial(n-1)
+
+input("Factorial - n! = n x (n - 1) x ... x 1 base case: 0! = 1. Press Enter ")
+print(f"     4! = {factorial(4)}  = 4 x 3 x 2 x 1")
+print(f"     5! = {factorial(5)}  = 5 x 4 x 3 x 2 x 1")
+
+n= int(input("Enter a number (try 3 or 6): "))
+guess= input(f"What is {str(n)} !?")
+input("n! = n x factorial(n-1) base case: 0! =1. Press Enter")
+print(f"     {str(n)}! = {factorial(n)}  your guess: {guess}")
